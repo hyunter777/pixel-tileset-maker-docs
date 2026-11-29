@@ -23,7 +23,7 @@ board at each end.
 ## Build a house
 
 1. Use **Tools ▸ Pixel Tileset Maker ▸ Create Map Setup**, or add a tilemap named **Buildings** with
-   **Mode = Individual** and **Order in Layer = 10** so the house sorts with props and characters by height.
+   **Mode = Individual** and **Order in Layer = 8**, just below props (10), so doors, windows and signs always draw over the walls in Built-in and URP 2D.
 2. In the Tile Palette, pick the biome's palette and the **Buildings** tilemap.
 3. Paint a block of roof, for example 5 cells wide and 3 high, then a block of wall right below it, 5 wide and 2 high.
 4. Drag a **door** onto the bottom wall row so its foot sits on the bottom edge of the wall, then add windows and a

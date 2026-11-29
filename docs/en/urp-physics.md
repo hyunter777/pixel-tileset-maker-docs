@@ -11,7 +11,7 @@ dependency on URP: the URP menu items find URP when it is installed and are grey
 |---|---|
 | **Ground** | Tilemap, Order in Layer 0 |
 | **Paths and water** | Tilemap, Order in Layer 1, with a collider |
-| **Buildings** | Tilemap for walls and roofs, sorted with the props by height, with a collider |
+| **Buildings** | Tilemap for walls and roofs, drawn just below the props (order 8), with a collider |
 | **Props** | Empty parent for prop prefabs |
 | Camera | Gets **Sort By Y** (Custom Axis 0, 1, 0) |
 
