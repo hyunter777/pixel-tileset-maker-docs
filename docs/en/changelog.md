@@ -4,8 +4,15 @@
 
 First release.
 
-- Biome Maker window: live preview, 24-slot palette, seed, path edge, water shore and water values, prop selection.
-- 6 preset biomes: Meadow, Snowfield, Autumn Forest, Desert, Dungeon and Lava Cave.
-- Saves RuleTiles (47 joins), a Tile Palette, prop, wall decoration and flame prefabs, and a cliff set per biome.
-- Cliff brush for plateaus, cliff faces, shadows and stairs.
-- 7 sample scenes, including Regenerate Demo.
+- Biome Maker window: live preview, 24-slot palette with palette import and Warm, Cool and Night moods, ground,
+  path, tree and wall styles, seed, path edge, water shore and water values, prop selection.
+- 10 preset biomes: Meadow, Snowfield, Autumn Forest, Desert, Swamp, Graveyard, Ancient Ruins, Coast, Dungeon and
+  Lava Cave, with 28 biome props on top of the shared ones.
+- Saves RuleTiles, a Tile Palette, prop, wall decoration and flame prefabs, a cliff set, and outdoors a building kit
+  and a scatter brush, per biome.
+- Generate Map: one-click outdoor and multi-room indoor maps, every walkable cell reachable.
+- Cliff brush for plateaus, cliff faces, shadows and stairs; scatter brush for small props.
+- Building kit: three wall styles, two roof styles, door, two windows, chimney, market stall and sign board.
+- 2D colliders, Create Map Setup, and URP 2D lighting for flames.
+- Swaying flowers and reeds, animated campfire, torches, candles and water.
+- 12 sample scenes, including Village and Regenerate Demo.

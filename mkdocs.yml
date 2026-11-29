@@ -60,8 +60,11 @@ nav:
       - The preset biomes: biomes.md
       - What a save writes: output.md
   - Building maps:
+      - Generate a map: map-generator.md
       - Painting with the Tile Palette: painting.md
       - Cliffs and stairs: cliffs.md
+      - Buildings: buildings.md
+      - URP and 2D physics: urp-physics.md
       - Sample scenes: samples.md
   - Help:
       - FAQ and troubleshooting: faq.md

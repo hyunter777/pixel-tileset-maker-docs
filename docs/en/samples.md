@@ -1,17 +1,18 @@
 # Sample scenes
 
-`Assets/PixelTilesetStudio/Samples/Scenes/` holds 7 scenes. Each map is built only from what a biome save writes:
+`Assets/PixelTilesetStudio/Samples/Scenes/` holds 12 scenes. Each map is built only from what a biome save writes:
 its RuleTiles, its cliff brush and its prefabs.
 
 | Scene | What it shows |
 |---|---|
-| **Meadow**, **Snowfield**, **Autumn Forest**, **Desert** | An outdoor map: ground, path, pond, a plateau with stairs, props. |
+| **Meadow**, **Snowfield**, **Autumn Forest**, **Desert**, **Swamp**, **Graveyard**, **Ancient Ruins**, **Coast** | An outdoor map: ground, path, pond, a plateau with stairs, the biome's props. |
+| **Village** | Houses, a shop with a sign, a market row, a well and a campfire, built from the Meadow building kit. |
 | **Dungeon**, **Lava Cave** | Two rooms joined by a doorway: walls, void, floor, a pool, props, lit torches and flames. |
 | **Regenerate Demo** | The outdoor map made with the saved biome **Demo Remix**. |
 
 ![The Lava Cave sample scene](assets/images/scene-lava-cave.png)
 
-Water, pools and flames animate in Play mode. The camera has **Sort By Y**, so props overlap in the right order.
+Water, pools, flames and the swaying flowers and reeds animate in Play mode. The camera has **Sort By Y**, so props overlap in the right order.
 
 The characters standing in the scenes are static sample sprites in `Samples/Units/`.
 

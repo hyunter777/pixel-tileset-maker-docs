@@ -7,7 +7,7 @@ shows it live. Nothing is written to your project until you save.
 
 ## Left: biomes
 
-- **Biomes** lists the 6 presets. The filter buttons show **All**, **Outdoor**, **Indoor** or **My biomes**, and the
+- **Biomes** lists the 10 presets. The filter buttons show **All**, **Outdoor**, **Indoor** or **My biomes**, and the
   search box finds a biome by name.
 - **My biomes** lists the biomes saved in `Assets/PixelTilesetStudio/Biomes/`. The presets that ship with the package
   are already saved there.
@@ -52,6 +52,31 @@ Below the preview, **Tile sets** lists every set of the biome with its tile coun
 - **Biome default** returns all 24 slots to the biome's own colours: the preset's colours for a preset and for
   anything saved from it, or the Meadow / Dungeon colours for a biome started with **New**.
 
+#### Import a palette
+
+- **Import palette…** opens a text box. Paste 4 to 64 colours as `#rrggbb` lines (a Lospec .hex file), a paint.net
+  .txt palette or a GIMP .gpl palette, then press **Apply**.
+- **From PNG…** takes the colours of an image: a Lospec palette PNG, a palette strip or a screenshot. Images with
+  more than 64 colours are reduced to 32 first.
+
+Each slot takes the imported colour closest to its role (grass, path, wood, stone, water...), and each ramp is then
+ordered from dark to light, so shading still reads. With a small palette, one colour may serve two roles; click the
+slot and pick another colour if you want them apart.
+
+#### Moods
+
+**Warm**, **Cool** and **Night** shift all 24 slots at once. Night is darker and bluer; flames, flowers and
+highlights stay lit. Every import and mood is a single undo step.
+
+### Style
+
+| Row | Choices | What it changes |
+|---|---|---|
+| Ground (outdoor) | Grass, Sand, Snow, Leaf litter | The ground tile, its variants and the plateau tops |
+| Path (outdoor) | Dirt, Gravel, Cobble, Planks | The path tile, its variants and the cliff stairs |
+| Trees (outdoor) | Leafy, Pine, Bare, Palm, Willow | The five tree props |
+| Walls (indoor) | Brick, Cave rock, Ruin stone | Room walls and the wall tops |
+
 ### Edges and water
 
 | Group | Values |
@@ -72,7 +97,14 @@ and palette always give the same tiles.
 ### Props
 
 Each prop is a card; click it to include it or leave it out of the biome. Left-out props are not saved, and a save
-removes their prefabs from the biome's folder.
+removes their prefabs from the biome's folder. Outdoor biomes also list the extra props of every other outdoor
+biome (cacti, gravestones, pumpkins, shells, ruins and more); they are left out until you include them, and they take
+the open biome's colours.
+
+### Save
+
+**2D colliders** (on by default) saves blocking colliders with the tiles and prefabs. See
+[URP and 2D physics](urp-physics.md#colliders).
 
 ## Footer
 

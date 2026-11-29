@@ -11,10 +11,12 @@ them keep working and show the new look.
 | `Tiles/<name> <set>.asset` | One RuleTile per set (Ground, Path, Water, …). Paint these. |
 | `Palette/<name>.prefab` | A Tile Palette holding all the RuleTiles. It appears in **Window ▸ 2D ▸ Tile Palette**. |
 | `<name> Cliff Brush.asset` | The cliff brush for this biome. See [Cliffs and stairs](cliffs.md). |
+| `<name> Scatter Brush.asset` | Outdoor biomes: the scatter brush, loaded with the biome's walk-over props. See [Painting](painting.md#scatter-brush). |
 | `Cliff Set.asset` | The cliff pieces the brush places (tops, faces, shadows, stairs). |
-| `Prefabs/Props/` | One prefab per prop, with a SpriteRenderer and a foot pivot. |
+| `Prefabs/Props/` | One prefab per prop, with a SpriteRenderer and a foot pivot. Flowers and reeds sway; the campfire burns. |
+| `Prefabs/Building/` | Outdoor biomes: door, windows, chimney, market stall and sign board. See [Buildings](buildings.md). |
 | `Prefabs/Wall/` | Wall or cliff decorations. Indoor biomes also get `wall_torch_lit`, a torch with its flame. |
-| `Prefabs/Fx/` | Indoor biomes: animated flames (brazier, candle, wall torch). |
+| `Prefabs/Fx/` | Animated flames: brazier, candle and wall torch indoors, the campfire flame outdoors. |
 
 The RuleTiles are a Pixel Tileset Maker RuleTile type (`BiomeRuleTile`). They work like Unity's RuleTile and also
 spread random variants evenly over the map.
@@ -27,13 +29,15 @@ spread random variants evenly over the map.
 | `paving47.png`, `mud47*.png`, `gravel47*.png`, `tallgrass47*.png`, `flowers47*.png` | The other 47-tile sets and their variants. |
 | `dfloor.png`, `dwall47*.png`, `dvoid47.png`, `dwater47_f*.png`, `dover.png` | Indoor room sets. |
 | `cliff_top.png`, `cliff_face.png`, `cliff_shadow.png`, `cliff_stair.png` | Cliff pieces. |
+| `building/` | Wall and roof sheets (16 pieces each, 8 columns) and the building prefabs' images. |
 | `mat/` | Ground base tiles, variants and small decals. |
-| `props/`, `wall/`, `fx/` | Prop, wall decoration and flame images. |
+| `props/`, `wall/`, `fx/` | Prop, wall decoration, flame and sway frame images. |
 | `sprites.json`, `*.json` | Slicing data and tile order for each image. |
-| `biome.json` | The biome itself: 24 colours, values, seed and left-out props. Biome Maker opens this. |
+| `biome.json` | The biome itself: 24 colours, styles, values, seed and the props left out or added. Biome Maker opens this. |
 
 All images are 32 pixels per unit, Point filtered, uncompressed and without mipmaps. Each 47-tile atlas has 8 columns,
-one tile per join, in ascending join order.
+one tile per join, in ascending join order. Wall and roof sheets hold piece *n* for the neighbour mask *n*
+(north 1, east 2, south 4, west 8).
 
 ## Using the images elsewhere
 

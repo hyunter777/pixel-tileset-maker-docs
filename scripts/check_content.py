@@ -28,6 +28,9 @@ docs/en/biomes.md
 docs/en/output.md
 docs/en/painting.md
 docs/en/cliffs.md
+docs/en/map-generator.md
+docs/en/buildings.md
+docs/en/urp-physics.md
 docs/en/samples.md
 docs/en/faq.md
 docs/en/changelog.md
@@ -40,6 +43,8 @@ docs/en/assets/images/palette-meadow.png
 docs/en/assets/images/scene-meadow.png
 docs/en/assets/images/scene-lava-cave.png
 docs/en/assets/images/scene-regenerate.png
+docs/en/assets/images/mapgen-meadow.png
+docs/en/assets/images/village.png
 '''.split())
 OPTIONAL_PUBLIC_FILES = {'.github/workflows/pages.yml'}
 IGNORED = {'.git', '.venv', '.build', '.cache', 'site', '__pycache__'}
