@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Usage questions (Q&A)
+    url: https://github.com/hyunter777/pixel-tileset-maker-docs/discussions/categories/q-a
+    about: Ask how to use the tiles in your game. Mark helpful answers as accepted.
+  - name: Documentation
+    url: https://hyunter777.github.io/pixel-tileset-maker-docs/
+    about: Read the quick start, the Biome Maker and painting guides and the FAQ.
+  - name: Publisher website
+    url: https://www.flycat.co.kr
+    about: Publisher information and contact details.

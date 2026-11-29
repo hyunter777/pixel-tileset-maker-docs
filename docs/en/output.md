@@ -1,0 +1,45 @@
+# What a save writes
+
+**Save** and **Save as** write one folder per biome: `Assets/PixelTilesetStudio/Biomes/<name>/`. Saving again
+rewrites the same files and updates the existing assets in place, so tilemaps, palettes and scene objects that use
+them keep working and show the new look.
+
+## Ready to use in Unity
+
+| Path | What it is |
+|---|---|
+| `Tiles/<name> <set>.asset` | One RuleTile per set (Ground, Path, Water, …). Paint these. |
+| `Palette/<name>.prefab` | A Tile Palette holding all the RuleTiles. It appears in **Window ▸ 2D ▸ Tile Palette**. |
+| `<name> Cliff Brush.asset` | The cliff brush for this biome. See [Cliffs and stairs](cliffs.md). |
+| `Cliff Set.asset` | The cliff pieces the brush places (tops, faces, shadows, stairs). |
+| `Prefabs/Props/` | One prefab per prop, with a SpriteRenderer and a foot pivot. |
+| `Prefabs/Wall/` | Wall or cliff decorations. Indoor biomes also get `wall_torch_lit`, a torch with its flame. |
+| `Prefabs/Fx/` | Indoor biomes: animated flames (brazier, candle, wall torch). |
+
+The RuleTiles are a Pixel Tileset Maker RuleTile type (`BiomeRuleTile`). They work like Unity's RuleTile and also
+spread random variants evenly over the map.
+
+## Source images
+
+| Path | What it is |
+|---|---|
+| `blob47.png`, `blob47_water_f*.png` | Path and water atlases (one per water frame). |
+| `paving47.png`, `mud47*.png`, `gravel47*.png`, `tallgrass47*.png`, `flowers47*.png` | The other 47-tile sets and their variants. |
+| `dfloor.png`, `dwall47*.png`, `dvoid47.png`, `dwater47_f*.png`, `dover.png` | Indoor room sets. |
+| `cliff_top.png`, `cliff_face.png`, `cliff_shadow.png`, `cliff_stair.png` | Cliff pieces. |
+| `mat/` | Ground base tiles, variants and small decals. |
+| `props/`, `wall/`, `fx/` | Prop, wall decoration and flame images. |
+| `sprites.json`, `*.json` | Slicing data and tile order for each image. |
+| `biome.json` | The biome itself: 24 colours, values, seed and left-out props. Biome Maker opens this. |
+
+All images are 32 pixels per unit, Point filtered, uncompressed and without mipmaps. Each 47-tile atlas has 8 columns,
+one tile per join, in ascending join order.
+
+## Using the images elsewhere
+
+The PNG files are plain sprite sheets. To use them outside Unity's Tile Palette, read the tile order from the JSON
+file next to each atlas.
+
+## Deleting a biome
+
+Delete its folder in the Project window. Tilemaps that used its tiles show empty cells.
