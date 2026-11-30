@@ -13,6 +13,7 @@ First release.
 - Generate Map: one-click outdoor and multi-room indoor maps, every walkable cell reachable.
 - Cliff brush for plateaus, cliff faces, shadows and stairs; scatter brush for small props.
 - Building kit: three wall styles, two roof styles, door, two windows, chimney, market stall and sign board.
-- 2D colliders, Create Map Setup, and URP 2D lighting for flames.
+- 2D colliders, Create Map Setup, and URP 2D lighting for flames. Under URP 2D, sprites sort by height (Set URP 2D
+  Renderer to Sort By Y).
 - Swaying flowers and reeds, animated campfire, torches, candles and water.
 - 12 sample scenes, including Village and Regenerate Demo.

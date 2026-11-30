@@ -15,8 +15,16 @@ dependency on URP: the URP menu items find URP when it is installed and are grey
 | **Props** | Empty parent for prop prefabs |
 | Camera | Gets **Sort By Y** (Custom Axis 0, 1, 0) |
 
-Under URP it also adds a **Global Light 2D** if the scene has none, and switches the map's sprites and tilemaps to
-URP's lit sprite material so 2D lights shade them.
+Under URP it also adds a **Global Light 2D** if the scene has none, switches the map's sprites and tilemaps to
+URP's lit sprite material so 2D lights shade them, and sets your 2D Renderer to sort by height (next section).
+
+## Sort by height under URP
+
+URP's **2D Renderer** does not use the camera's sort axis. Out of the box it sorts like a plain orthographic camera,
+so props and characters on the same order do not overlap by height. **Tools ▸ Pixel Tileset Maker ▸ Set URP 2D
+Renderer to Sort By Y** sets **Transparency Sort Mode** to **Custom Axis (0, 1, 0)** on every 2D Renderer of the
+active URP asset. **Create Map Setup** and **Add 2D Lights to Flames** run it for you. It changes that Renderer
+asset in your project (the Console names it), and you can set it back in the asset's Inspector.
 
 ## 2D lights (URP)
 

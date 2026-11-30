@@ -46,7 +46,7 @@ pivot is at the foot, so place them where they stand.
 
 Props on the same sorting order should be sorted front to back by their height on the screen. Add **Pixel Tileset
 Maker ▸ Sort By Y** to your camera (the sample scenes already have it), or set **Project Settings ▸ Graphics ▸
-Transparency Sort Mode** to **Custom Axis** with axis **(0, 1, 0)** to apply it to every camera and the Scene view.
+Transparency Sort Mode** to **Custom Axis** with axis **(0, 1, 0)** to apply it to every camera and the Scene view. Under URP the 2D Renderer ignores the camera's sort axis: run **Tools ▸ Pixel Tileset Maker ▸ Set URP 2D Renderer to Sort By Y** once (Create Map Setup and Add 2D Lights do it for you).
 
 Flowers and reeds sway gently in Play mode, and the campfire burns. Both are flipbooks of the biome's own pixels.
 

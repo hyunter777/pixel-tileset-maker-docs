@@ -12,7 +12,7 @@ its RuleTiles, its cliff brush and its prefabs.
 
 ![The Lava Cave sample scene](assets/images/scene-lava-cave.png)
 
-Water, pools, flames and the swaying flowers and reeds animate in Play mode. The camera has **Sort By Y**, so props overlap in the right order.
+Water, pools, flames and the swaying flowers and reeds animate in Play mode. The camera has **Sort By Y**, so props overlap in the right order. Under URP 2D, run **Tools ▸ Pixel Tileset Maker ▸ Set URP 2D Renderer to Sort By Y** once (see [URP and 2D physics](urp-physics.md#sort-by-height-under-urp)).
 
 The characters standing in the scenes are static sample sprites in `Samples/Units/`.
 

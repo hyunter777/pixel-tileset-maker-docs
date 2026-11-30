@@ -46,7 +46,8 @@ are already limited to safe ranges; this message is a last check.
 ## Trees or props overlap in the wrong order
 
 Add **Pixel Tileset Maker ▸ Sort By Y** to the camera, or set **Project Settings ▸ Graphics ▸ Transparency Sort Mode**
-to **Custom Axis (0, 1, 0)**. See [Painting with the Tile Palette](painting.md#props).
+to **Custom Axis (0, 1, 0)**. Under URP 2D, run **Tools ▸ Pixel Tileset Maker ▸ Set URP 2D Renderer to Sort By Y**
+once. See [URP and 2D physics](urp-physics.md#sort-by-height-under-urp).
 
 ## The tiles look blurry or have thin lines between them
 
