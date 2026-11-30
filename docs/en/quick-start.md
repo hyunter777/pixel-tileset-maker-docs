@@ -3,7 +3,7 @@
 ## 1. Install
 
 1. Make sure the project has the **2D Tilemap Extras** and **2D Sprite** packages (Window ▸ Package Manager). A new
-   Unity 6 project made from the 2D template already has both.
+   Unity 2022.3 or Unity 6 project made from the 2D template already has both.
 2. Import the Pixel Tileset Maker package. Everything goes into `Assets/PixelTilesetStudio/`.
 
 ## 2. Open a sample scene

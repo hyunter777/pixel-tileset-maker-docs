@@ -26,7 +26,7 @@ spread random variants evenly over the map.
 | Path | What it is |
 |---|---|
 | `blob47.png`, `blob47_water_f*.png` | Path and water atlases (one per water frame). |
-| `paving47.png`, `mud47*.png`, `gravel47*.png`, `tallgrass47*.png`, `flowers47*.png` | The other 47-tile sets and their variants. |
+| `paving47.png`, `mud47*.png`, `gravel47*.png`, `tallgrass47*.png`, `flowers47*.png` | The other 47-tile sets and their variants (`flowers47` is the Grass Patch set). |
 | `dfloor.png`, `dwall47*.png`, `dvoid47.png`, `dwater47_f*.png`, `dover.png` | Indoor room sets. |
 | `cliff_top.png`, `cliff_face.png`, `cliff_shadow.png`, `cliff_stair.png` | Cliff pieces. |
 | `bridge.png` | Outdoor biomes: 16 east-west and 16 north-south bridge pieces over each water frame. |

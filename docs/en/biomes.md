@@ -24,10 +24,10 @@ pads in the desert). In biomes without flowers, the grass variants show tufts, p
 ## Tile sets in every biome
 
 **Outdoor** biomes: Ground (a base tile and 8 variants), Path, Water (animated), Paving, Mud, Gravel, Tall grass,
-Flowers, the cliff set, and the building kit: Wall Timber, Wall Plank, Wall Stone, Roof Shingle and Roof Thatch.
+Grass Patch, the cliff set, and the building kit: Wall Timber, Wall Plank, Wall Stone, Roof Shingle and Roof Thatch.
 
-The **Flowers** set is a patch of short grass tufts: green on grass, dry grass on sand, snow and leaf litter. Flowers
-themselves are props (see the scatter brush).
+The **Grass Patch** set is a patch of short grass tufts: green on grass, dry grass on sand and snow, ochre-tipped on
+leaf litter. Flowers themselves are props (see the scatter brush).
 
 Path and water edges follow the ground style: grass reaches over a path and wet earth lines the shore; sand drifts
 over a path and wet sand with surf lines the water; snow lumps edge a path and ice rims the water; leaves scatter over
@@ -39,7 +39,7 @@ Water (animated) and the cliff set.
 
 Every set except the ground and the building kit covers all **47 ways** a tile can meet its neighbours, so edges and
 inside corners join wherever you paint. Wall and roof tiles cover the 16 ways they meet their neighbours. Mud, Gravel,
-Tall grass and Flowers also have a second variant that is mixed in evenly.
+Tall grass and Grass Patch also have a second variant that is mixed in evenly.
 
 ## Shared props
 

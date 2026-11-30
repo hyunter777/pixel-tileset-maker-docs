@@ -12,7 +12,7 @@ Store EULA. See [Support and licenses](support.md).
 
 ## Is there a map editor?
 
-Maps are built with Unity's Tile Palette, which every Unity 6 project has, and **Generate Map** makes a whole
+Maps are built with Unity's Tile Palette, which every Unity 2D project has, and **Generate Map** makes a whole
 playable map in one click that you can then paint over. See [Generate a map](map-generator.md) and
 [Painting with the Tile Palette](painting.md).
 
