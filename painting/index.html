@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://hyunter777.github.io/pixel-tileset-maker-docs/painting/">
       
       
-        <link rel="prev" href="../output/">
+        <link rel="prev" href="../map-generator/">
       
       
         <link rel="next" href="../cliffs/">
@@ -567,6 +567,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../map-generator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generate a map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -663,6 +691,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#scatter-brush" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scatter brush
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pixel-perfect-display" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -697,6 +736,62 @@
     
   
     Cliffs and stairs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../buildings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Buildings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../urp-physics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    URP and 2D physics
   
 
     
@@ -948,6 +1043,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#scatter-brush" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scatter brush
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pixel-perfect-display" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -980,6 +1086,8 @@
 pick the right edge and corner piece as you paint.</p>
 <p><img alt="The Meadow palette" src="../assets/images/palette-meadow.png" /></p>
 <h2 id="set-up-a-scene">Set up a scene<a class="headerlink" href="#set-up-a-scene" title="Permanent link">&para;</a></h2>
+<p>The quickest way: <strong>Tools ▸ Pixel Tileset Maker ▸ Create Map Setup</strong> adds a Grid with the tilemaps below, a Props
+parent and a camera that sorts by height. See <a href="../urp-physics/#map-setup">URP and 2D physics</a>. To set it up by hand:</p>
 <ol>
 <li><strong>GameObject ▸ 2D Object ▸ Tilemap ▸ Rectangular</strong> creates a Grid with one tilemap. Name it <code>Ground</code>.</li>
 <li>Right-click the Grid ▸ <strong>2D Object ▸ Tilemap ▸ Rectangular</strong> again for a second tilemap, <code>Paths and water</code>.</li>
@@ -1004,6 +1112,10 @@ pick the right edge and corner piece as you paint.</p>
 <tr>
 <td>Cliff layers (made by the cliff brush)</td>
 <td>2 to 5</td>
+</tr>
+<tr>
+<td>Buildings (walls and roofs, Mode = Individual)</td>
+<td>10</td>
 </tr>
 <tr>
 <td>Props, units</td>
@@ -1036,7 +1148,20 @@ The Dungeon and Lava Cave sample scenes show a finished layout set up this way.<
 pivot is at the foot, so place them where they stand.</p>
 <p>Props on the same sorting order should be sorted front to back by their height on the screen. Add <strong>Pixel Tileset
 Maker ▸ Sort By Y</strong> to your camera (the sample scenes already have it), or set <strong>Project Settings ▸ Graphics ▸
-Transparency Sort Mode</strong> to <strong>Custom Axis</strong> with axis <strong>(0, 1, 0)</strong> to apply it to every camera and the Scene view.</p>
+Transparency Sort Mode</strong> to <strong>Custom Axis</strong> with axis <strong>(0, 1, 0)</strong> to apply it to every camera and the Scene view. Under URP the 2D Renderer ignores the camera's sort axis: run <strong>Tools ▸ Pixel Tileset Maker ▸ Set URP 2D Renderer to Sort By Y</strong> once (Create Map Setup and Add 2D Lights do it for you).</p>
+<p>Flowers and reeds sway gently in Play mode, and the campfire burns. Both are flipbooks of the biome's own pixels.</p>
+<h2 id="scatter-brush">Scatter brush<a class="headerlink" href="#scatter-brush" title="Permanent link">&para;</a></h2>
+<p>Each outdoor biome has a <strong><biome> Scatter Brush</strong> with its walk-over props (flowers, mushrooms, pebbles, shells and
+the like). Pick it in the Tile Palette's brush list and paint on any tilemap of the Grid:</p>
+<ul>
+<li>Every cell inside the circle gets a random prop at the <strong>Density</strong> you set, nudged off the cell centre by up to
+  <strong>Jitter</strong>, and flipped at random.</li>
+<li>Cells that already hold a prop, or that block movement (water, walls, cliff faces, trees), are skipped.</li>
+<li>Erase (<strong>D</strong>, or Shift-click) removes the brush's own props inside the circle; other props stay.</li>
+<li>Each stroke is one undo step.</li>
+</ul>
+<p>The props go under the map's <strong>Props</strong> object. Change the list in the brush asset's Inspector to scatter other
+prefabs.</p>
 <h2 id="pixel-perfect-display">Pixel-perfect display<a class="headerlink" href="#pixel-perfect-display" title="Permanent link">&para;</a></h2>
 <p>The tiles are 32 px. For a sharp result, use an orthographic camera and a size that maps whole pixels to the screen,
 or add Unity's <strong>Pixel Perfect Camera</strong> with <strong>Assets Pixels Per Unit = 32</strong>.</p>
@@ -1075,7 +1200,7 @@ or add Unity's <strong>Pixel Perfect Camera</strong> with <strong>Assets Pixels 
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../output/" class="md-footer__link md-footer__link--prev" aria-label="Previous: What a save writes">
+          <a href="../map-generator/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Generate a map">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1085,7 +1210,7 @@ or add Unity's <strong>Pixel Perfect Camera</strong> with <strong>Assets Pixels 
                 Previous
               </span>
               <div class="md-ellipsis">
-                What a save writes
+                Generate a map
               </div>
             </div>
           </a>

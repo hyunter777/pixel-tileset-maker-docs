@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://hyunter777.github.io/pixel-tileset-maker-docs/samples/">
       
       
-        <link rel="prev" href="../cliffs/">
+        <link rel="prev" href="../urp-physics/">
       
       
         <link rel="next" href="../faq/">
@@ -570,6 +570,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../map-generator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generate a map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../painting/" class="md-nav__link">
         
   
@@ -606,6 +634,62 @@
     
   
     Cliffs and stairs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../buildings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Buildings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../urp-physics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    URP and 2D physics
   
 
     
@@ -932,7 +1016,7 @@
 
 
 <h1 id="sample-scenes">Sample scenes<a class="headerlink" href="#sample-scenes" title="Permanent link">&para;</a></h1>
-<p><code>Assets/PixelTilesetStudio/Samples/Scenes/</code> holds 7 scenes. Each map is built only from what a biome save writes:
+<p><code>Assets/PixelTilesetStudio/Samples/Scenes/</code> holds 12 scenes. Each map is built only from what a biome save writes:
 its RuleTiles, its cliff brush and its prefabs.</p>
 <table>
 <thead>
@@ -943,8 +1027,12 @@ its RuleTiles, its cliff brush and its prefabs.</p>
 </thead>
 <tbody>
 <tr>
-<td><strong>Meadow</strong>, <strong>Snowfield</strong>, <strong>Autumn Forest</strong>, <strong>Desert</strong></td>
-<td>An outdoor map: ground, path, pond, a plateau with stairs, props.</td>
+<td><strong>Meadow</strong>, <strong>Snowfield</strong>, <strong>Autumn Forest</strong>, <strong>Desert</strong>, <strong>Swamp</strong>, <strong>Graveyard</strong>, <strong>Ancient Ruins</strong>, <strong>Coast</strong></td>
+<td>An outdoor map: ground, path, pond, a plateau with stairs, the biome's props.</td>
+</tr>
+<tr>
+<td><strong>Village</strong></td>
+<td>Houses, a shop with a sign, a market row, a well and a campfire, built from the Meadow building kit.</td>
 </tr>
 <tr>
 <td><strong>Dungeon</strong>, <strong>Lava Cave</strong></td>
@@ -957,7 +1045,7 @@ its RuleTiles, its cliff brush and its prefabs.</p>
 </tbody>
 </table>
 <p><img alt="The Lava Cave sample scene" src="../assets/images/scene-lava-cave.png" /></p>
-<p>Water, pools and flames animate in Play mode. The camera has <strong>Sort By Y</strong>, so props overlap in the right order.</p>
+<p>Water, pools, flames and the swaying flowers and reeds animate in Play mode. The camera has <strong>Sort By Y</strong>, so props overlap in the right order. Under URP 2D, run <strong>Tools ▸ Pixel Tileset Maker ▸ Set URP 2D Renderer to Sort By Y</strong> once (see <a href="../urp-physics/#sort-by-height-under-urp">URP and 2D physics</a>).</p>
 <p>The characters standing in the scenes are static sample sprites in <code>Samples/Units/</code>.</p>
 <h2 id="regenerate-demo">Regenerate Demo<a class="headerlink" href="#regenerate-demo" title="Permanent link">&para;</a></h2>
 <p><img alt="The Regenerate Demo scene" src="../assets/images/scene-regenerate.png" /></p>
@@ -1006,7 +1094,7 @@ its RuleTiles, its cliff brush and its prefabs.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../cliffs/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Cliffs and stairs">
+          <a href="../urp-physics/" class="md-footer__link md-footer__link--prev" aria-label="Previous: URP and 2D physics">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1016,7 +1104,7 @@ its RuleTiles, its cliff brush and its prefabs.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Cliffs and stairs
+                URP and 2D physics
               </div>
             </div>
           </a>

@@ -16,7 +16,7 @@
         <link rel="prev" href="../biomes/">
       
       
-        <link rel="next" href="../painting/">
+        <link rel="next" href="../map-generator/">
       
       
         
@@ -661,6 +661,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../map-generator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generate a map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../painting/" class="md-nav__link">
         
   
@@ -697,6 +725,62 @@
     
   
     Cliffs and stairs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../buildings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Buildings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../urp-physics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    URP and 2D physics
   
 
     
@@ -1001,12 +1085,20 @@ them keep working and show the new look.</p>
 <td>The cliff brush for this biome. See <a href="../cliffs/">Cliffs and stairs</a>.</td>
 </tr>
 <tr>
+<td><code>&lt;name&gt; Scatter Brush.asset</code></td>
+<td>Outdoor biomes: the scatter brush, loaded with the biome's walk-over props. See <a href="../painting/#scatter-brush">Painting</a>.</td>
+</tr>
+<tr>
 <td><code>Cliff Set.asset</code></td>
 <td>The cliff pieces the brush places (tops, faces, shadows, stairs).</td>
 </tr>
 <tr>
 <td><code>Prefabs/Props/</code></td>
-<td>One prefab per prop, with a SpriteRenderer and a foot pivot.</td>
+<td>One prefab per prop, with a SpriteRenderer and a foot pivot. Flowers and reeds sway; the campfire burns.</td>
+</tr>
+<tr>
+<td><code>Prefabs/Building/</code></td>
+<td>Outdoor biomes: door, windows, chimney, market stall and sign board. See <a href="../buildings/">Buildings</a>.</td>
 </tr>
 <tr>
 <td><code>Prefabs/Wall/</code></td>
@@ -1014,7 +1106,7 @@ them keep working and show the new look.</p>
 </tr>
 <tr>
 <td><code>Prefabs/Fx/</code></td>
-<td>Indoor biomes: animated flames (brazier, candle, wall torch).</td>
+<td>Animated flames: brazier, candle and wall torch indoors, the campfire flame outdoors.</td>
 </tr>
 </tbody>
 </table>
@@ -1046,12 +1138,16 @@ spread random variants evenly over the map.</p>
 <td>Cliff pieces.</td>
 </tr>
 <tr>
+<td><code>building/</code></td>
+<td>Wall and roof sheets (16 pieces each, 8 columns) and the building prefabs' images.</td>
+</tr>
+<tr>
 <td><code>mat/</code></td>
 <td>Ground base tiles, variants and small decals.</td>
 </tr>
 <tr>
 <td><code>props/</code>, <code>wall/</code>, <code>fx/</code></td>
-<td>Prop, wall decoration and flame images.</td>
+<td>Prop, wall decoration, flame and sway frame images.</td>
 </tr>
 <tr>
 <td><code>sprites.json</code>, <code>*.json</code></td>
@@ -1059,12 +1155,13 @@ spread random variants evenly over the map.</p>
 </tr>
 <tr>
 <td><code>biome.json</code></td>
-<td>The biome itself: 24 colours, values, seed and left-out props. Biome Maker opens this.</td>
+<td>The biome itself: 24 colours, styles, values, seed and the props left out or added. Biome Maker opens this.</td>
 </tr>
 </tbody>
 </table>
 <p>All images are 32 pixels per unit, Point filtered, uncompressed and without mipmaps. Each 47-tile atlas has 8 columns,
-one tile per join, in ascending join order.</p>
+one tile per join, in ascending join order. Wall and roof sheets hold piece <em>n</em> for the neighbour mask <em>n</em>
+(north 1, east 2, south 4, west 8).</p>
 <h2 id="using-the-images-elsewhere">Using the images elsewhere<a class="headerlink" href="#using-the-images-elsewhere" title="Permanent link">&para;</a></h2>
 <p>The PNG files are plain sprite sheets. To use them outside Unity's Tile Palette, read the tile order from the JSON
 file next to each atlas.</p>
@@ -1122,13 +1219,13 @@ file next to each atlas.</p>
         
         
           
-          <a href="../painting/" class="md-footer__link md-footer__link--next" aria-label="Next: Painting with the Tile Palette">
+          <a href="../map-generator/" class="md-footer__link md-footer__link--next" aria-label="Next: Generate a map">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Painting with the Tile Palette
+                Generate a map
               </div>
             </div>
             <div class="md-footer__button md-icon">

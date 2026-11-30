@@ -648,6 +648,34 @@
   
   
     <li class="md-nav__item">
+      <a href="map-generator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generate a map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="painting/" class="md-nav__link">
         
   
@@ -684,6 +712,62 @@
     
   
     Cliffs and stairs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="buildings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Buildings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="urp-physics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    URP and 2D physics
   
 
     
@@ -959,22 +1043,28 @@ Unity's own Tile Palette.</p>
 <p><img alt="The Biome Maker window" src="assets/images/biome-maker.png" /></p>
 <h2 id="what-ships-with-the-package">What ships with the package<a class="headerlink" href="#what-ships-with-the-package" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>The Biome Maker window</strong> (<strong>Tools ▸ Pixel Tileset Maker ▸ Biome Maker</strong>): live preview, 24-slot palette, seed,
-  edge and water values, prop selection, save. See <a href="biome-maker/">Biome Maker</a>.</li>
-<li><strong>6 preset biomes, already saved:</strong> Meadow, Snowfield, Autumn Forest and Desert (outdoor), Dungeon and Lava Cave
-  (indoor). See <a href="biomes/">The preset biomes</a>.</li>
-<li><strong>Ready Unity assets for each biome:</strong> autotiling RuleTiles (47 joins each), a Tile Palette, prop, flame and wall
-  decoration prefabs, and a cliff set. See <a href="output/">What a save writes</a>.</li>
-<li><strong>A cliff brush</strong> that lays out cliff tops, faces, shadows and stairs while you paint plateau cells. See
-  <a href="cliffs/">Cliffs and stairs</a>.</li>
-<li><strong>7 sample scenes:</strong> one per biome and one that shows a saved biome updating after you change it. See
-  <a href="samples/">Sample scenes</a>.</li>
+<li><strong>The Biome Maker window</strong> (<strong>Tools ▸ Pixel Tileset Maker ▸ Biome Maker</strong>): live preview, 24-slot palette with
+  palette import and moods, ground, path, tree and wall styles, seed, edge and water values, prop selection, save.
+  See <a href="biome-maker/">Biome Maker</a>.</li>
+<li><strong>10 preset biomes, already saved:</strong> Meadow, Snowfield, Autumn Forest, Desert, Swamp, Graveyard, Ancient Ruins
+  and Coast (outdoor), Dungeon and Lava Cave (indoor). See <a href="biomes/">The preset biomes</a>.</li>
+<li><strong>Ready Unity assets for each biome:</strong> autotiling RuleTiles, a Tile Palette, prop, flame and wall decoration
+  prefabs, a cliff set and, outdoors, a building kit and a scatter brush. See <a href="output/">What a save writes</a>.</li>
+<li><strong>A one-click map generator</strong> for outdoor maps and multi-room indoor maps, every cell reachable. See
+  <a href="map-generator/">Generate a map</a>.</li>
+<li><strong>Brushes:</strong> a cliff brush that lays out cliff tops, faces, shadows and stairs, and a scatter brush for flowers and
+  small props. See <a href="cliffs/">Cliffs and stairs</a> and <a href="painting/#scatter-brush">Painting with the Tile Palette</a>.</li>
+<li><strong>Buildings:</strong> walls, roofs, door, windows, chimney, market stall and sign in each outdoor biome's colours. See
+  <a href="buildings/">Buildings</a>.</li>
+<li><strong>2D colliders and URP 2D lights:</strong> walls, water, cliffs and solid props block; torches light the dungeon under
+  URP. See <a href="urp-physics/">URP and 2D physics</a>.</li>
+<li><strong>12 sample scenes:</strong> one per biome, a village, and one that shows a saved biome updating after you change it.
+  See <a href="samples/">Sample scenes</a>.</li>
 </ul>
-<p>The package makes <strong>tiles and props</strong>. You build maps with Unity's Tile Palette; there is no separate map editor.</p>
 <h2 id="start-here">Start here<a class="headerlink" href="#start-here" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Follow the <a href="quick-start/">quick start</a>: open a sample scene, then make your own biome.</li>
-<li>Paint a map with <a href="painting/">Painting with the Tile Palette</a>.</li>
+<li>Generate a map with <a href="map-generator/">Generate a map</a>, or paint one with <a href="painting/">Painting with the Tile Palette</a>.</li>
 <li>Add raised ground with <a href="cliffs/">Cliffs and stairs</a>.</li>
 </ol>
 <h2 id="tested-environment">Tested environment<a class="headerlink" href="#tested-environment" title="Permanent link">&para;</a></h2>
@@ -982,7 +1072,7 @@ Unity's own Tile Palette.</p>
 <li>Unity <strong>6000.0.47f1</strong> or newer (Unity 6).</li>
 <li>The <strong>2D Tilemap Extras</strong> (<code>com.unity.2d.tilemap.extras</code>) and <strong>2D Sprite</strong> (<code>com.unity.2d.sprite</code>) packages, both
   included in Unity's 2D template.</li>
-<li>The Built-in render pipeline.</li>
+<li>The Built-in render pipeline, or URP with the 2D Renderer.</li>
 <li>Pixel contract: 32 pixels per unit, Point filtering, no compression, no mipmaps.</li>
 </ul>
 

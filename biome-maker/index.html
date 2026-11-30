@@ -540,6 +540,45 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Palette">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#import-a-palette" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import a palette
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moods
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#style" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Style
+      
+    </span>
+  </a>
+  
 </li>
         
           <li class="md-nav__item">
@@ -569,6 +608,17 @@
     <span class="md-ellipsis">
       
         Props
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Save
       
     </span>
   </a>
@@ -722,6 +772,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../map-generator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generate a map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../painting/" class="md-nav__link">
         
   
@@ -758,6 +836,62 @@
     
   
     Cliffs and stairs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../buildings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Buildings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../urp-physics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    URP and 2D physics
   
 
     
@@ -1029,6 +1163,45 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Palette">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#import-a-palette" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import a palette
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moods
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#style" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Style
+      
+    </span>
+  </a>
+  
 </li>
         
           <li class="md-nav__item">
@@ -1058,6 +1231,17 @@
     <span class="md-ellipsis">
       
         Props
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Save
       
     </span>
   </a>
@@ -1103,7 +1287,7 @@ shows it live. Nothing is written to your project until you save.</p>
 <p><img alt="The Biome Maker window" src="../assets/images/biome-maker.png" /></p>
 <h2 id="left-biomes">Left: biomes<a class="headerlink" href="#left-biomes" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Biomes</strong> lists the 6 presets. The filter buttons show <strong>All</strong>, <strong>Outdoor</strong>, <strong>Indoor</strong> or <strong>My biomes</strong>, and the
+<li><strong>Biomes</strong> lists the 10 presets. The filter buttons show <strong>All</strong>, <strong>Outdoor</strong>, <strong>Indoor</strong> or <strong>My biomes</strong>, and the
   search box finds a biome by name.</li>
 <li><strong>My biomes</strong> lists the biomes saved in <code>Assets/PixelTilesetStudio/Biomes/</code>. The presets that ship with the package
   are already saved there.</li>
@@ -1179,6 +1363,51 @@ the 32 px grid and <strong>Water</strong> plays the water animation (Space). Dra
 <li><strong>Biome default</strong> returns all 24 slots to the biome's own colours: the preset's colours for a preset and for
   anything saved from it, or the Meadow / Dungeon colours for a biome started with <strong>New</strong>.</li>
 </ul>
+<h4 id="import-a-palette">Import a palette<a class="headerlink" href="#import-a-palette" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>Import palette…</strong> opens a text box. Paste 4 to 64 colours as <code>#rrggbb</code> lines (a Lospec .hex file), a paint.net
+  .txt palette or a GIMP .gpl palette, then press <strong>Apply</strong>.</li>
+<li><strong>From PNG…</strong> takes the colours of an image: a Lospec palette PNG, a palette strip or a screenshot. Images with
+  more than 64 colours are reduced to 32 first.</li>
+</ul>
+<p>Each slot takes the imported colour closest to its role (grass, path, wood, stone, water...), and each ramp is then
+ordered from dark to light, so shading still reads. With a small palette, one colour may serve two roles; click the
+slot and pick another colour if you want them apart.</p>
+<h4 id="moods">Moods<a class="headerlink" href="#moods" title="Permanent link">&para;</a></h4>
+<p><strong>Warm</strong>, <strong>Cool</strong> and <strong>Night</strong> shift all 24 slots at once. Night is darker and bluer; flames, flowers and
+highlights stay lit. Every import and mood is a single undo step.</p>
+<h3 id="style">Style<a class="headerlink" href="#style" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Row</th>
+<th>Choices</th>
+<th>What it changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ground (outdoor)</td>
+<td>Grass, Sand, Snow, Leaf litter</td>
+<td>The ground tile, its variants and the plateau tops</td>
+</tr>
+<tr>
+<td>Path (outdoor)</td>
+<td>Dirt, Gravel, Cobble, Planks</td>
+<td>The path tile, its variants and the cliff stairs</td>
+</tr>
+<tr>
+<td>Trees (outdoor)</td>
+<td>Leafy, Pine, Bare, Palm, Willow</td>
+<td>The five tree props</td>
+</tr>
+<tr>
+<td>Walls (indoor)</td>
+<td>Brick, Cave rock, Ruin stone</td>
+<td>Room walls and the wall tops</td>
+</tr>
+</tbody>
+</table>
 <h3 id="edges-and-water">Edges and water<a class="headerlink" href="#edges-and-water" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -1210,7 +1439,12 @@ stay the same. Type any whole number. The same seed
 and palette always give the same tiles.</p>
 <h3 id="props">Props<a class="headerlink" href="#props" title="Permanent link">&para;</a></h3>
 <p>Each prop is a card; click it to include it or leave it out of the biome. Left-out props are not saved, and a save
-removes their prefabs from the biome's folder.</p>
+removes their prefabs from the biome's folder. Outdoor biomes also list the extra props of every other outdoor
+biome (cacti, gravestones, pumpkins, shells, ruins and more); they are left out until you include them, and they take
+the open biome's colours.</p>
+<h3 id="save">Save<a class="headerlink" href="#save" title="Permanent link">&para;</a></h3>
+<p><strong>2D colliders</strong> (on by default) saves blocking colliders with the tiles and prefabs. See
+<a href="../urp-physics/#colliders">URP and 2D physics</a>.</p>
 <h2 id="footer">Footer<a class="headerlink" href="#footer" title="Permanent link">&para;</a></h2>
 <p>The status line shows the generation time and the check results: seam errors, outline breaks and the palette count
 (<code>palette 24/24</code>). A biome saves only when it has no seam errors and no outline breaks; otherwise the window says
