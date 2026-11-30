@@ -11,7 +11,7 @@ dependency on URP: the URP menu items find URP when it is installed and are grey
 |---|---|
 | **Ground** | Tilemap, Order in Layer 0 |
 | **Paths and water** | Tilemap, Order in Layer 1, with a collider |
-| **Buildings** | Tilemap for walls and roofs, drawn just below the props (order 8), with a collider |
+| **Buildings** | Tilemap for walls and roofs, rendered just below the props (order 8), with a collider |
 | **Props** | Empty parent for prop prefabs |
 | Camera | Gets **Sort By Y** (Custom Axis 0, 1, 0) |
 
@@ -35,6 +35,15 @@ for a dark dungeon lit by its torches.
 - The flames themselves keep the unlit material, so they always glow.
 - Sprites and tilemaps that use Unity's default sprite material are switched to the lit one. A material you set
   yourself is left alone.
+
+## Normal maps
+
+Turn on **URP normal maps** next to **Save** in Biome Maker and save again. Every sprite texture of the biome gets a
+normal map in `normals/`, set as the sprite's `_NormalMap` secondary texture. URP 2D lights with **Normal Maps**
+turned on then light the edges of tiles, cliffs and props as raised shapes. The Graveyard preset has it on.
+
+- The normal maps are made from each sprite's own shape and shading; nothing is added to the colour images.
+- Turn the toggle off and save again to remove the secondary textures. Built-in rendering ignores them.
 
 ## Colliders
 

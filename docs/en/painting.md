@@ -32,6 +32,9 @@ parent and a camera that sorts by height. See [URP and 2D physics](urp-physics.m
 - Switch the active tilemap to `Paths and water` and paint **Path**, **Water**, **Mud** and the other sets. Each set
   joins to itself; where it meets nothing it shows its edge over the ground below.
 - Water and indoor pools animate in Play mode.
+- Paint **Bridge EW** (east-west) or **Bridge NS** (north-south) on the same tilemap as the water, across it. The water
+  joins the bridge without a shore, the bridge animates with the water below it, and it has no collider, so
+  characters cross it.
 
 Indoor biomes work the same way: fill **Floor**, then on the second tilemap paint **Room Void** where the
 outside is, **Room Wall** for walls, **Room Floor** inside, and **Room Pool** or **Corridor** where you need them.
@@ -47,6 +50,9 @@ pivot is at the foot, so place them where they stand.
 Props on the same sorting order should be sorted front to back by their height on the screen. Add **Pixel Tileset
 Maker ▸ Sort By Y** to your camera (the sample scenes already have it), or set **Project Settings ▸ Graphics ▸
 Transparency Sort Mode** to **Custom Axis** with axis **(0, 1, 0)** to apply it to every camera and the Scene view. Under URP the 2D Renderer ignores the camera's sort axis: run **Tools ▸ Pixel Tileset Maker ▸ Set URP 2D Renderer to Sort By Y** once (Create Map Setup and Add 2D Lights do it for you).
+
+Outdoor biomes also have two waterfall prefabs, `waterfall` and `waterfall_wide`, in `Prefabs/Props/`. Place one
+on a cliff face with its foot on the water below.
 
 Flowers and reeds sway gently in Play mode, and the campfire burns. Both are flipbooks of the biome's own pixels.
 

@@ -14,7 +14,8 @@ cliff brush and the scatter brush.
 4. Press **Generate**. **Again (next seed)** makes the next variation.
 
 With **Replace the last generated map** on, Generate and Again swap the previous result for the new one. Each
-generation is a single undo step (**Ctrl+Z**).
+generation is a single undo step (**Ctrl+Z**). **Build it in a new scene** asks to save the open scene first, then
+builds the map in a new, empty scene.
 
 ## Outdoor maps
 
@@ -26,7 +27,13 @@ generation is a single undo step (**Ctrl+Z**).
 | **Cliffs** | Plateaus with cliff faces and a stair |
 | **Patches** | Flowers, tall grass, gravel and mud patches |
 
-Paths run from the map edges to a crossing near the middle. Ponds get lily pads in biomes that have them.
+| Option | What it adds |
+|---|---|
+| **Village** | Two to four houses near the middle, from the biome's building kit: walls, a roof, a door, windows and sometimes a chimney. Each door gets a trail to the paths. |
+| **River** | A river two cells wide across the map. Where a path crosses it, the generator lays a bridge (Bridge EW or Bridge NS), so both banks stay reachable. |
+
+Paths run from the map edges to a crossing near the middle. Ponds get lily pads in biomes that have them. On a
+crowded map there may be no room for a house; the report line says how many houses and bridge cells were placed.
 
 ## Indoor maps
 

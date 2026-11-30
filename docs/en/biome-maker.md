@@ -9,8 +9,9 @@ shows it live. Nothing is written to your project until you save.
 
 - **Biomes** lists the 10 presets. The filter buttons show **All**, **Outdoor**, **Indoor** or **My biomes**, and the
   search box finds a biome by name.
-- **My biomes** lists the biomes saved in `Assets/PixelTilesetStudio/Biomes/`. The presets that ship with the package
-  are already saved there.
+- **My biomes** lists the biomes you saved in `Assets/PixelTilesetStudio/Biomes/`.
+- **Sample biomes** lists the saved biomes that the sample scenes use. They are saved like your own, so you can open,
+  change and save them; the sample scenes then show the new look.
 - Click a biome to open it. A preset opens as an unsaved copy: change it, then **Save as**.
 
 ## Top bar
@@ -22,7 +23,9 @@ shows it live. Nothing is written to your project until you save.
 | **Save as** | Saves under a new name, in a new folder. |
 | **Undo** / **Redo** | Steps through your changes (Ctrl+Z / Ctrl+Y). Ctrl+S saves. |
 
-The name next to the window title shows **Not saved yet**, **Unsaved changes** or **Saved**.
+The name next to the window title shows **Not saved yet**, **Unsaved changes** or **Saved**. After a save, the
+status bar offers the next steps: **Tile Palette** opens the biome's palette, **Generate Map…** opens the map
+generator with this biome picked, and **Show folder** selects the saved folder in the Project window.
 
 ## Centre: preview
 
@@ -51,6 +54,13 @@ Below the preview, **Tile sets** lists every set of the biome with its tile coun
   to the biome's own colour.
 - **Biome default** returns all 24 slots to the biome's own colours: the preset's colours for a preset and for
   anything saved from it, or the Meadow / Dungeon colours for a biome started with **New**.
+- Hover a swatch to see what the slot colours (for example *Ground, darkest: tuft roots and contact shadows*).
+
+#### Recolour a whole group
+
+Under the selected swatch, **Hue**, **Saturation** and **Lightness** move every slot of that group together (the
+whole grass ramp, the whole water ramp...). The ramp keeps its order from dark to light, so shading still reads.
+Each drag is one undo step, and the sliders return to the middle after it.
 
 #### Import a palette
 
@@ -75,7 +85,11 @@ highlights stay lit. Every import and mood is a single undo step.
 | Ground (outdoor) | Grass, Sand, Snow, Leaf litter | The ground tile, its variants and the plateau tops |
 | Path (outdoor) | Dirt, Gravel, Cobble, Planks | The path tile, its variants and the cliff stairs |
 | Trees (outdoor) | Leafy, Pine, Bare, Palm, Willow | The five tree props |
+| Cliff (outdoor) | Earth, Sandstone, Stone | The cliff faces and their side walls, from the biome's colours |
 | Walls (indoor) | Brick, Cave rock, Ruin stone | Room walls and the wall tops |
+
+**Randomize style** picks random styles, a new seed and turns every colour group a little, as one undo step. Press it
+again for another look, or **Undo** to go back.
 
 ### Edges and water
 
@@ -105,6 +119,12 @@ the open biome's colours.
 
 **2D colliders** (on by default) saves blocking colliders with the tiles and prefabs. See
 [URP and 2D physics](urp-physics.md#colliders).
+
+**URP normal maps** saves a normal map for every sprite texture and sets it as the sprite's `_NormalMap`, so URP 2D
+lights shade tiles and props. See [URP and 2D physics](urp-physics.md#normal-maps).
+
+**Export PNG sheet…** writes every set of the biome into one PNG, with a JSON index of where each block sits, for
+another engine or an art program. 47-tile blocks keep the saved layout (8 columns of 32 px).
 
 ## Footer
 

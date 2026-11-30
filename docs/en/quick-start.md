@@ -9,7 +9,8 @@
 ## 2. Open a sample scene
 
 Open `Assets/PixelTilesetStudio/Samples/Scenes/Meadow.unity`. It is a small map built only from the Meadow biome's
-RuleTiles, cliff brush and prop prefabs. Lava Cave, Dungeon, Desert, Autumn Forest and Snowfield have a scene each.
+RuleTiles, cliff brush and prop prefabs. Every preset biome has a scene of its own, with its own layout, plus
+**Village** and **Regenerate Demo**: 12 scenes in all. See [Sample scenes](samples.md).
 
 ![The Meadow sample scene](assets/images/scene-meadow.png)
 
@@ -23,17 +24,25 @@ RuleTiles, cliff brush and prop prefabs. Lava Cave, Dungeon, Desert, Autumn Fore
 The save writes a folder in `Assets/PixelTilesetStudio/Biomes/<name>/` with the tiles, a Tile Palette and prefabs.
 See [What a save writes](output.md).
 
-## 4. Paint a map
+## 4. Generate a map
 
-1. In a scene, create a tilemap: **GameObject ▸ 2D Object ▸ Tilemap ▸ Rectangular**.
-2. Open **Window ▸ 2D ▸ Tile Palette** and pick your biome's palette in the palette list.
-3. Pick the **Ground** tile and fill the area, then paint **Path**, **Water** and the other sets on a second tilemap
-   above it. Edges join by themselves.
+After **Save**, press **Generate Map…** in the Biome Maker's status bar (or **Tools ▸ Pixel Tileset Maker ▸ Generate
+Map**). Pick a size and a seed, turn on **River** or **Village** if you like, and press **Generate**. You get a
+playable map of ordinary tilemaps and prefabs. See [Generate a map](map-generator.md).
+
+## 5. Paint a map
+
+1. Choose **Tools ▸ Pixel Tileset Maker ▸ Create Map Setup**. It adds a grid with the ground, paths-and-water and
+   buildings tilemaps, a Props object and a camera that sorts by height.
+2. Open **Window ▸ 2D ▸ Tile Palette** (or **Tile Palette** in the Biome Maker's status bar) and pick your biome's
+   palette.
+3. Pick the **Ground** tile and fill the area on **Ground**, then paint **Path**, **Water**, **Bridge EW** /
+   **Bridge NS** and the other sets on **Paths and water**. Edges join by themselves.
 
 See [Painting with the Tile Palette](painting.md) for layers and sorting, and [Cliffs and stairs](cliffs.md) for raised
 ground.
 
-## 5. Change it later
+## 6. Change it later
 
 Open the biome again in Biome Maker, change it and click **Save**. The same folder is written again, so maps built
 with it pick up the new look. The **Regenerate Demo** scene shows this: see [Sample scenes](samples.md).

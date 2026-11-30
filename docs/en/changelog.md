@@ -16,4 +16,8 @@ First release.
 - 2D colliders, Create Map Setup, and URP 2D lighting for flames. Under URP 2D, sprites sort by height (Set URP 2D
   Renderer to Sort By Y).
 - Swaying flowers and reeds, animated campfire, torches, candles and water.
-- 12 sample scenes, including Village and Regenerate Demo.
+- 12 sample scenes, each with its own layout, including Village and Regenerate Demo.
+- Hue, saturation and lightness sliders per colour group, Randomize style, and a cliff style row.
+- Bridges (east-west and north-south) for the water tilemap, and two animated waterfall prefabs.
+- Generate Map options: River (with bridges where paths cross) and Village (houses with door trails).
+- Optional URP normal maps for every sprite, and Export PNG sheet with a JSON index.
