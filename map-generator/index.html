@@ -1094,7 +1094,8 @@ cliff brush and the scatter brush.</p>
 <li>Press <strong>Generate</strong>. <strong>Again (next seed)</strong> makes the next variation.</li>
 </ol>
 <p>With <strong>Replace the last generated map</strong> on, Generate and Again swap the previous result for the new one. Each
-generation is a single undo step (<strong>Ctrl+Z</strong>).</p>
+generation is a single undo step (<strong>Ctrl+Z</strong>). <strong>Build it in a new scene</strong> asks to save the open scene first, then
+builds the map in a new, empty scene.</p>
 <h2 id="outdoor-maps">Outdoor maps<a class="headerlink" href="#outdoor-maps" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1126,7 +1127,26 @@ generation is a single undo step (<strong>Ctrl+Z</strong>).</p>
 </tr>
 </tbody>
 </table>
-<p>Paths run from the map edges to a crossing near the middle. Ponds get lily pads in biomes that have them.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Village</strong></td>
+<td>Two to four houses near the middle, from the biome's building kit: walls, a roof, a door, windows and sometimes a chimney. Each door gets a trail to the paths.</td>
+</tr>
+<tr>
+<td><strong>River</strong></td>
+<td>A river two cells wide across the map. Where a path crosses it, the generator lays a bridge (Bridge EW or Bridge NS), so both banks stay reachable.</td>
+</tr>
+</tbody>
+</table>
+<p>Paths run from the map edges to a crossing near the middle. Ponds get lily pads in biomes that have them. On a
+crowded map there may be no room for a house; the report line says how many houses and bridge cells were placed.</p>
 <h2 id="indoor-maps">Indoor maps<a class="headerlink" href="#indoor-maps" title="Permanent link">&para;</a></h2>
 <table>
 <thead>

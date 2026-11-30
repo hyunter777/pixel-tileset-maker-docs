@@ -433,10 +433,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-paint-a-map" class="md-nav__link">
+  <a href="#4-generate-a-map" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Paint a map
+        4. Generate a map
       
     </span>
   </a>
@@ -444,10 +444,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-change-it-later" class="md-nav__link">
+  <a href="#5-paint-a-map" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. Change it later
+        5. Paint a map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-change-it-later" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Change it later
       
     </span>
   </a>
@@ -1043,10 +1054,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-paint-a-map" class="md-nav__link">
+  <a href="#4-generate-a-map" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Paint a map
+        4. Generate a map
       
     </span>
   </a>
@@ -1054,10 +1065,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-change-it-later" class="md-nav__link">
+  <a href="#5-paint-a-map" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. Change it later
+        5. Paint a map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-change-it-later" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Change it later
       
     </span>
   </a>
@@ -1090,7 +1112,8 @@
 </ol>
 <h2 id="2-open-a-sample-scene">2. Open a sample scene<a class="headerlink" href="#2-open-a-sample-scene" title="Permanent link">&para;</a></h2>
 <p>Open <code>Assets/PixelTilesetStudio/Samples/Scenes/Meadow.unity</code>. It is a small map built only from the Meadow biome's
-RuleTiles, cliff brush and prop prefabs. Lava Cave, Dungeon, Desert, Autumn Forest and Snowfield have a scene each.</p>
+RuleTiles, cliff brush and prop prefabs. Every preset biome has a scene of its own, with its own layout, plus
+<strong>Village</strong> and <strong>Regenerate Demo</strong>: 12 scenes in all. See <a href="../samples/">Sample scenes</a>.</p>
 <p><img alt="The Meadow sample scene" src="../assets/images/scene-meadow.png" /></p>
 <h2 id="3-make-your-own-biome">3. Make your own biome<a class="headerlink" href="#3-make-your-own-biome" title="Permanent link">&para;</a></h2>
 <ol>
@@ -1101,16 +1124,22 @@ RuleTiles, cliff brush and prop prefabs. Lava Cave, Dungeon, Desert, Autumn Fore
 </ol>
 <p>The save writes a folder in <code>Assets/PixelTilesetStudio/Biomes/&lt;name&gt;/</code> with the tiles, a Tile Palette and prefabs.
 See <a href="../output/">What a save writes</a>.</p>
-<h2 id="4-paint-a-map">4. Paint a map<a class="headerlink" href="#4-paint-a-map" title="Permanent link">&para;</a></h2>
+<h2 id="4-generate-a-map">4. Generate a map<a class="headerlink" href="#4-generate-a-map" title="Permanent link">&para;</a></h2>
+<p>After <strong>Save</strong>, press <strong>Generate Map…</strong> in the Biome Maker's status bar (or <strong>Tools ▸ Pixel Tileset Maker ▸ Generate
+Map</strong>). Pick a size and a seed, turn on <strong>River</strong> or <strong>Village</strong> if you like, and press <strong>Generate</strong>. You get a
+playable map of ordinary tilemaps and prefabs. See <a href="../map-generator/">Generate a map</a>.</p>
+<h2 id="5-paint-a-map">5. Paint a map<a class="headerlink" href="#5-paint-a-map" title="Permanent link">&para;</a></h2>
 <ol>
-<li>In a scene, create a tilemap: <strong>GameObject ▸ 2D Object ▸ Tilemap ▸ Rectangular</strong>.</li>
-<li>Open <strong>Window ▸ 2D ▸ Tile Palette</strong> and pick your biome's palette in the palette list.</li>
-<li>Pick the <strong>Ground</strong> tile and fill the area, then paint <strong>Path</strong>, <strong>Water</strong> and the other sets on a second tilemap
-   above it. Edges join by themselves.</li>
+<li>Choose <strong>Tools ▸ Pixel Tileset Maker ▸ Create Map Setup</strong>. It adds a grid with the ground, paths-and-water and
+   buildings tilemaps, a Props object and a camera that sorts by height.</li>
+<li>Open <strong>Window ▸ 2D ▸ Tile Palette</strong> (or <strong>Tile Palette</strong> in the Biome Maker's status bar) and pick your biome's
+   palette.</li>
+<li>Pick the <strong>Ground</strong> tile and fill the area on <strong>Ground</strong>, then paint <strong>Path</strong>, <strong>Water</strong>, <strong>Bridge EW</strong> /
+   <strong>Bridge NS</strong> and the other sets on <strong>Paths and water</strong>. Edges join by themselves.</li>
 </ol>
 <p>See <a href="../painting/">Painting with the Tile Palette</a> for layers and sorting, and <a href="../cliffs/">Cliffs and stairs</a> for raised
 ground.</p>
-<h2 id="5-change-it-later">5. Change it later<a class="headerlink" href="#5-change-it-later" title="Permanent link">&para;</a></h2>
+<h2 id="6-change-it-later">6. Change it later<a class="headerlink" href="#6-change-it-later" title="Permanent link">&para;</a></h2>
 <p>Open the biome again in Biome Maker, change it and click <strong>Save</strong>. The same folder is written again, so maps built
 with it pick up the new look. The <strong>Regenerate Demo</strong> scene shows this: see <a href="../samples/">Sample scenes</a>.</p>
 

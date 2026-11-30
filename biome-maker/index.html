@@ -544,6 +544,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#recolour-a-whole-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recolour a whole group
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#import-a-palette" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1167,6 +1178,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#recolour-a-whole-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recolour a whole group
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#import-a-palette" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1289,8 +1311,9 @@ shows it live. Nothing is written to your project until you save.</p>
 <ul>
 <li><strong>Biomes</strong> lists the 10 presets. The filter buttons show <strong>All</strong>, <strong>Outdoor</strong>, <strong>Indoor</strong> or <strong>My biomes</strong>, and the
   search box finds a biome by name.</li>
-<li><strong>My biomes</strong> lists the biomes saved in <code>Assets/PixelTilesetStudio/Biomes/</code>. The presets that ship with the package
-  are already saved there.</li>
+<li><strong>My biomes</strong> lists the biomes you saved in <code>Assets/PixelTilesetStudio/Biomes/</code>.</li>
+<li><strong>Sample biomes</strong> lists the saved biomes that the sample scenes use. They are saved like your own, so you can open,
+  change and save them; the sample scenes then show the new look.</li>
 <li>Click a biome to open it. A preset opens as an unsaved copy: change it, then <strong>Save as</strong>.</li>
 </ul>
 <h2 id="top-bar">Top bar<a class="headerlink" href="#top-bar" title="Permanent link">&para;</a></h2>
@@ -1320,7 +1343,9 @@ shows it live. Nothing is written to your project until you save.</p>
 </tr>
 </tbody>
 </table>
-<p>The name next to the window title shows <strong>Not saved yet</strong>, <strong>Unsaved changes</strong> or <strong>Saved</strong>.</p>
+<p>The name next to the window title shows <strong>Not saved yet</strong>, <strong>Unsaved changes</strong> or <strong>Saved</strong>. After a save, the
+status bar offers the next steps: <strong>Tile Palette</strong> opens the biome's palette, <strong>Generate Map…</strong> opens the map
+generator with this biome picked, and <strong>Show folder</strong> selects the saved folder in the Project window.</p>
 <h2 id="centre-preview">Centre: preview<a class="headerlink" href="#centre-preview" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1362,7 +1387,12 @@ the 32 px grid and <strong>Water</strong> plays the water animation (Space). Dra
   to the biome's own colour.</li>
 <li><strong>Biome default</strong> returns all 24 slots to the biome's own colours: the preset's colours for a preset and for
   anything saved from it, or the Meadow / Dungeon colours for a biome started with <strong>New</strong>.</li>
+<li>Hover a swatch to see what the slot colours (for example <em>Ground, darkest: tuft roots and contact shadows</em>).</li>
 </ul>
+<h4 id="recolour-a-whole-group">Recolour a whole group<a class="headerlink" href="#recolour-a-whole-group" title="Permanent link">&para;</a></h4>
+<p>Under the selected swatch, <strong>Hue</strong>, <strong>Saturation</strong> and <strong>Lightness</strong> move every slot of that group together (the
+whole grass ramp, the whole water ramp...). The ramp keeps its order from dark to light, so shading still reads.
+Each drag is one undo step, and the sliders return to the middle after it.</p>
 <h4 id="import-a-palette">Import a palette<a class="headerlink" href="#import-a-palette" title="Permanent link">&para;</a></h4>
 <ul>
 <li><strong>Import palette…</strong> opens a text box. Paste 4 to 64 colours as <code>#rrggbb</code> lines (a Lospec .hex file), a paint.net
@@ -1402,12 +1432,19 @@ highlights stay lit. Every import and mood is a single undo step.</p>
 <td>The five tree props</td>
 </tr>
 <tr>
+<td>Cliff (outdoor)</td>
+<td>Earth, Sandstone, Stone</td>
+<td>The cliff faces and their side walls, from the biome's colours</td>
+</tr>
+<tr>
 <td>Walls (indoor)</td>
 <td>Brick, Cave rock, Ruin stone</td>
 <td>Room walls and the wall tops</td>
 </tr>
 </tbody>
 </table>
+<p><strong>Randomize style</strong> picks random styles, a new seed and turns every colour group a little, as one undo step. Press it
+again for another look, or <strong>Undo</strong> to go back.</p>
 <h3 id="edges-and-water">Edges and water<a class="headerlink" href="#edges-and-water" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -1445,6 +1482,10 @@ the open biome's colours.</p>
 <h3 id="save">Save<a class="headerlink" href="#save" title="Permanent link">&para;</a></h3>
 <p><strong>2D colliders</strong> (on by default) saves blocking colliders with the tiles and prefabs. See
 <a href="../urp-physics/#colliders">URP and 2D physics</a>.</p>
+<p><strong>URP normal maps</strong> saves a normal map for every sprite texture and sets it as the sprite's <code>_NormalMap</code>, so URP 2D
+lights shade tiles and props. See <a href="../urp-physics/#normal-maps">URP and 2D physics</a>.</p>
+<p><strong>Export PNG sheet…</strong> writes every set of the biome into one PNG, with a JSON index of where each block sits, for
+another engine or an art program. 47-tile blocks keep the saved layout (8 columns of 32 px).</p>
 <h2 id="footer">Footer<a class="headerlink" href="#footer" title="Permanent link">&para;</a></h2>
 <p>The status line shows the generation time and the check results: seam errors, outline breaks and the palette count
 (<code>palette 24/24</code>). A biome saves only when it has no seam errors and no outline breaks; otherwise the window says

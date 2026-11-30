@@ -1137,6 +1137,9 @@ parent and a camera that sorts by height. See <a href="../urp-physics/#map-setup
 <li>Switch the active tilemap to <code>Paths and water</code> and paint <strong>Path</strong>, <strong>Water</strong>, <strong>Mud</strong> and the other sets. Each set
   joins to itself; where it meets nothing it shows its edge over the ground below.</li>
 <li>Water and indoor pools animate in Play mode.</li>
+<li>Paint <strong>Bridge EW</strong> (east-west) or <strong>Bridge NS</strong> (north-south) on the same tilemap as the water, across it. The water
+  joins the bridge without a shore, the bridge animates with the water below it, and it has no collider, so
+  characters cross it.</li>
 </ul>
 <p>Indoor biomes work the same way: fill <strong>Floor</strong>, then on the second tilemap paint <strong>Room Void</strong> where the
 outside is, <strong>Room Wall</strong> for walls, <strong>Room Floor</strong> inside, and <strong>Room Pool</strong> or <strong>Corridor</strong> where you need them.
@@ -1149,6 +1152,8 @@ pivot is at the foot, so place them where they stand.</p>
 <p>Props on the same sorting order should be sorted front to back by their height on the screen. Add <strong>Pixel Tileset
 Maker ▸ Sort By Y</strong> to your camera (the sample scenes already have it), or set <strong>Project Settings ▸ Graphics ▸
 Transparency Sort Mode</strong> to <strong>Custom Axis</strong> with axis <strong>(0, 1, 0)</strong> to apply it to every camera and the Scene view. Under URP the 2D Renderer ignores the camera's sort axis: run <strong>Tools ▸ Pixel Tileset Maker ▸ Set URP 2D Renderer to Sort By Y</strong> once (Create Map Setup and Add 2D Lights do it for you).</p>
+<p>Outdoor biomes also have two waterfall prefabs, <code>waterfall</code> and <code>waterfall_wide</code>, in <code>Prefabs/Props/</code>. Place one
+on a cliff face with its foot on the water below.</p>
 <p>Flowers and reeds sway gently in Play mode, and the campfire burns. Both are flipbooks of the biome's own pixels.</p>
 <h2 id="scatter-brush">Scatter brush<a class="headerlink" href="#scatter-brush" title="Permanent link">&para;</a></h2>
 <p>Each outdoor biome has a <strong><biome> Scatter Brush</strong> with its walk-over props (flowers, mushrooms, pebbles, shells and

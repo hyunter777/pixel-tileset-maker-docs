@@ -1094,7 +1094,7 @@ them keep working and show the new look.</p>
 </tr>
 <tr>
 <td><code>Prefabs/Props/</code></td>
-<td>One prefab per prop, with a SpriteRenderer and a foot pivot. Flowers and reeds sway; the campfire burns.</td>
+<td>One prefab per prop, with a SpriteRenderer and a foot pivot. Flowers and reeds sway; the campfire burns. Outdoors this includes the two waterfalls.</td>
 </tr>
 <tr>
 <td><code>Prefabs/Building/</code></td>
@@ -1138,6 +1138,14 @@ spread random variants evenly over the map.</p>
 <td>Cliff pieces.</td>
 </tr>
 <tr>
+<td><code>bridge.png</code></td>
+<td>Outdoor biomes: 16 east-west and 16 north-south bridge pieces over each water frame.</td>
+</tr>
+<tr>
+<td><code>normals/</code></td>
+<td>Only with <strong>URP normal maps</strong> on: a normal map for each sprite texture, at the same path.</td>
+</tr>
+<tr>
 <td><code>building/</code></td>
 <td>Wall and roof sheets (16 pieces each, 8 columns) and the building prefabs' images.</td>
 </tr>
@@ -1164,7 +1172,7 @@ one tile per join, in ascending join order. Wall and roof sheets hold piece <em>
 (north 1, east 2, south 4, west 8).</p>
 <h2 id="using-the-images-elsewhere">Using the images elsewhere<a class="headerlink" href="#using-the-images-elsewhere" title="Permanent link">&para;</a></h2>
 <p>The PNG files are plain sprite sheets. To use them outside Unity's Tile Palette, read the tile order from the JSON
-file next to each atlas.</p>
+file next to each atlas. <strong>Export PNG sheet…</strong> in Biome Maker packs every set into one PNG with a JSON index.</p>
 <h2 id="deleting-a-biome">Deleting a biome<a class="headerlink" href="#deleting-a-biome" title="Permanent link">&para;</a></h2>
 <p>Delete its folder in the Project window. Tilemaps that used its tiles show empty cells.</p>
 

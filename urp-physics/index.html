@@ -775,6 +775,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#normal-maps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Normal maps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#colliders" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1032,6 +1043,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#normal-maps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Normal maps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#colliders" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1082,7 +1104,7 @@ dependency on URP: the URP menu items find URP when it is installed and are grey
 </tr>
 <tr>
 <td><strong>Buildings</strong></td>
-<td>Tilemap for walls and roofs, drawn just below the props (order 8), with a collider</td>
+<td>Tilemap for walls and roofs, rendered just below the props (order 8), with a collider</td>
 </tr>
 <tr>
 <td><strong>Props</strong></td>
@@ -1110,6 +1132,14 @@ for a dark dungeon lit by its torches.</p>
 <li>The flames themselves keep the unlit material, so they always glow.</li>
 <li>Sprites and tilemaps that use Unity's default sprite material are switched to the lit one. A material you set
   yourself is left alone.</li>
+</ul>
+<h2 id="normal-maps">Normal maps<a class="headerlink" href="#normal-maps" title="Permanent link">&para;</a></h2>
+<p>Turn on <strong>URP normal maps</strong> next to <strong>Save</strong> in Biome Maker and save again. Every sprite texture of the biome gets a
+normal map in <code>normals/</code>, set as the sprite's <code>_NormalMap</code> secondary texture. URP 2D lights with <strong>Normal Maps</strong>
+turned on then light the edges of tiles, cliffs and props as raised shapes. The Graveyard preset has it on.</p>
+<ul>
+<li>The normal maps are made from each sprite's own shape and shading; nothing is added to the colour images.</li>
+<li>Turn the toggle off and save again to remove the secondary textures. Built-in rendering ignores them.</li>
 </ul>
 <h2 id="colliders">Colliders<a class="headerlink" href="#colliders" title="Permanent link">&para;</a></h2>
 <p>Each biome is saved with <strong>2D colliders</strong> on by default (the toggle is next to <strong>Save</strong> in Biome Maker).</p>
