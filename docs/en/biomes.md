@@ -26,6 +26,14 @@ pads in the desert). In biomes without flowers, the grass variants show tufts, p
 **Outdoor** biomes: Ground (a base tile and 8 variants), Path, Water (animated), Paving, Mud, Gravel, Tall grass,
 Flowers, the cliff set, and the building kit: Wall Timber, Wall Plank, Wall Stone, Roof Shingle and Roof Thatch.
 
+The **Flowers** set is a patch of short grass tufts: green on grass, dry grass on sand, snow and leaf litter. Flowers
+themselves are props (see the scatter brush).
+
+Path and water edges follow the ground style: grass reaches over a path and wet earth lines the shore; sand drifts
+over a path and wet sand with surf lines the water; snow lumps edge a path and ice rims the water; leaves scatter over
+a path on leaf litter. The Swamp shore is a band of mud. Plateau sides are a grassy bank, a sand slope or a snow
+cornice.
+
 **Indoor** biomes: Floor, Room Floor, Room Wall, Room Void, Room Pool (animated), Corridor, Paving, Mud, Gravel,
 Water (animated) and the cliff set.
 

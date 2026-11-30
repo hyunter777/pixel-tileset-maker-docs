@@ -21,3 +21,5 @@ First release.
 - Bridges (east-west and north-south) for the water tilemap, and two animated waterfall prefabs.
 - Generate Map options: River (with bridges where paths cross) and Village (houses with door trails).
 - Optional URP normal maps for every sprite, and Export PNG sheet with a JSON index.
+- Soft path and shore edges that follow the ground style (grass, sand, snow, leaf litter, swamp mud), plateau sides
+  that match the ground, and grass-tuft patches in the Flowers set.

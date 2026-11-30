@@ -25,7 +25,7 @@ builds the map in a new, empty scene.
 | **Trees** | How densely trees fill the open ground |
 | **Props** | Rocks, flowers, fences and the biome's other props |
 | **Cliffs** | Plateaus with cliff faces and a stair |
-| **Patches** | Flowers, tall grass, gravel and mud patches |
+| **Patches** | Grass tuft (Flowers), tall grass, gravel and mud patches |
 
 | Option | What it adds |
 |---|---|
