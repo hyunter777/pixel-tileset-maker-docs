@@ -28,11 +28,6 @@ Pixel Tileset Maker is distributed on the Unity Asset Store, so its use is gover
 [Standard Unity Asset Store EULA](https://unity.com/legal/as-terms). The preset biomes and the tiles and prefabs you
 generate may be used in the games you make.
 
-## Third-party credits
-
-- **Geist** font (Regular and Bold), SIL Open Font License 1.1, used for the Biome Maker window's text. The license
-  text ships next to the font files in the package.
-
 ## Documentation
 
 Documentation and product screenshots: Copyright (c) 2026 FlyCat. See the repository
